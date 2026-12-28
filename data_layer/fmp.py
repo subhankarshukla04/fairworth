@@ -31,7 +31,7 @@ class FmpClient:
             if params:
                 qs = '&' + '&'.join(f'{k}={v}' for k, v in params.items())
             url = f'{FMP_BASE}/{path}?apikey={self.api_key}{qs}'
-            req = urllib.request.Request(url, headers={'User-Agent': 'AXIOM-Platform/1.0'})
+            req = urllib.request.Request(url, headers={'User-Agent': 'Fairworth-Platform/1.0'})
             with urllib.request.urlopen(req, timeout=8) as resp:
                 return json.loads(resp.read().decode())
         except Exception as e:

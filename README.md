@@ -1,4 +1,4 @@
-# Axiom
+# Fairworth
 
 An equity research tool built around one principle: every assumption should
 be legible before the headline is trusted.
@@ -11,7 +11,7 @@ user is an analyst who wants to read each assumption before relying on the
 output.
 
 > **What this is, and what it isn't.**
-> Axiom is a research aid, not a quantitative alpha system and not a
+> Fairworth is a research aid, not a quantitative alpha system and not a
 > regulated valuation product. The headline value combines (a) hand-curated
 > sub-sector multiples and blend weights stored in `valuation/config/*.json`,
 > (b) a DCF engine using Damodaran-style synthetic credit spreads, and
@@ -220,7 +220,7 @@ The model was validated on 76 companies across all sectors. The test was blind: 
 ## Quickstart
 
 ```bash
-git clone https://github.com/subhankarshukla04/axiom.git
+git clone https://github.com/subhankarshukla04/fairworth.git
 cd axiom
 pip install -r requirements.txt
 

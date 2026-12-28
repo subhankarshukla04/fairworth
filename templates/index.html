@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AXIOM — Institutional Investment Intelligence</title>
+    <title>Fairworth — Institutional Investment Intelligence</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles_professional.css') }}?v=3">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/ticker_add.css') }}?v=1">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 <body>
     <nav class="navbar">
         <div class="container">
-            <h1 class="logo" style="font-weight:800;letter-spacing:2px;">AXIOM</h1>
+            <h1 class="logo" style="font-weight:800;letter-spacing:2px;">Fairworth</h1>
             <div class="nav-links">
                 <a href="#" onclick="showView('dashboard')" class="nav-link active" data-view="dashboard">Dashboard</a>
                 <a href="#" onclick="showView('companies')" class="nav-link" data-view="companies">Portfolio</a>
@@ -36,7 +36,7 @@
     </nav>
 
 
-    <!-- AXIOM Live Rates Bar -->
+    <!-- Fairworth Live Rates Bar -->
     <div id="axiom-rates-bar" style="display:none;background:var(--bg-secondary);border-bottom:1px solid var(--border-color);padding:6px 24px;gap:24px;align-items:center;font-size:12px;font-family:'Courier New',monospace;">
         <span style="color:var(--text-muted);font-family:inherit;font-size:11px;letter-spacing:1px;">LIVE RATES</span>
         <span id="rate-10y">10Y: <strong>—</strong></span>
@@ -393,7 +393,7 @@
     </div>
 
 
-    <!-- Alerts View (AXIOM) -->
+    <!-- Alerts View (Fairworth) -->
     <div id="alerts-view" class="container" style="display:none; padding-top:20px;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
             <h2>Alerts</h2>
@@ -644,7 +644,7 @@
                     </div>
 
 
-                    <!-- Anomaly Warnings (AXIOM) -->
+                    <!-- Anomaly Warnings (Fairworth) -->
                     <div id="axiom-anomaly-panel" style="display:none;" class="form-section">
                         <div style="background:rgba(251,191,36,0.1);border:1px solid #fbbf24;border-radius:8px;padding:16px;">
                             <h3 style="color:#fbbf24;margin-bottom:12px;font-size:14px;">Assumption Anomalies Detected</h3>
@@ -705,7 +705,7 @@
                     </div>
 
 
-                    <!-- Anomaly Warnings (AXIOM) -->
+                    <!-- Anomaly Warnings (Fairworth) -->
                     <div id="axiom-anomaly-panel" style="display:none;" class="form-section">
                         <div style="background:rgba(251,191,36,0.1);border:1px solid #fbbf24;border-radius:8px;padding:16px;">
                             <h3 style="color:#fbbf24;margin-bottom:12px;font-size:14px;">Assumption Anomalies Detected</h3>
@@ -729,7 +729,7 @@
                 <span class="close" onclick="closeValuationModal()">&times;</span>
             </div>
             <div class="modal-body">
-                <!-- AXIOM Valuation Tabs (hidden until more tabs are enabled) -->
+                <!-- Fairworth Valuation Tabs (hidden until more tabs are enabled) -->
                 <div style="display:none;gap:0;border-bottom:2px solid var(--border-color);margin-bottom:20px;overflow-x:auto;">
                     <button class="axiom-vtab active" data-tab="vtab-dcf" onclick="switchValTab('vtab-dcf',this)" style="padding:8px 20px;border:none;background:transparent;cursor:pointer;font-weight:600;border-bottom:2px solid #3b82f6;color:#3b82f6;white-space:nowrap;">DCF Analysis</button>
                     <button class="axiom-vtab" data-tab="vtab-lbo" onclick="switchValTab('vtab-lbo',this)" style="display:none">LBO Model</button>

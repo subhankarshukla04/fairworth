@@ -54,7 +54,7 @@ export function Evolution() {
   return (
     <section id="evolution" className="wrap pt-24" aria-labelledby="evo-h">
       <Reveal>
-      <SectionHead n="03" label="Evolution" id="evo-h" title="How Axiom evolved" intro="Four versions. Each one started with something I found wrong in the last." />
+      <SectionHead n="03" label="Evolution" id="evo-h" title="How Fairworth evolved" intro="Four versions. Each one started with something I found wrong in the last." />
 
       <ol>
         <Stage date="Nov 2025" tag="v1" title="v1: a blended number">
@@ -75,7 +75,7 @@ export function Evolution() {
           <h4 className="pt-3 font-mono text-xs font-medium uppercase tracking-wider text-ink">What changed</h4>
           <ul className="list-disc space-y-3 pl-5">{CHANGED.map((c) => <li key={c}>{c}</li>)}</ul>
           <h4 className="pt-3 font-mono text-xs font-medium uppercase tracking-wider text-ink">The test result</h4>
-          <p>Information Coefficient (IC) in one line: each month, rank the stocks by Axiom&apos;s score, rank them again by what they returned against their sector, and measure how well the two lists match. +1 is a perfect match, 0 is no relationship, and -1 is the reverse.</p>
+          <p>Information Coefficient (IC) in one line: each month, rank the stocks by Fairworth&apos;s score, rank them again by what they returned against their sector, and measure how well the two lists match. +1 is a perfect match, 0 is no relationship, and -1 is the reverse.</p>
           <IcTable />
           <p className="pt-2 font-semibold text-ink">Read this before you trust it.</p>
           <ul className="space-y-3">

@@ -12,9 +12,9 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg">
       <div className="wrap flex h-14 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2.5" aria-label="Axiom home">
-          <span aria-hidden className="flex h-7 w-7 items-center justify-center rounded-md bg-accent font-mono font-semibold text-on-accent">A</span>
-          <span className="font-mono text-sm font-medium tracking-[0.2em]">AXIOM</span>
+        <Link href="/" className="flex items-center gap-2.5" aria-label="Fairworth home">
+          <span aria-hidden className="flex h-7 w-7 items-center justify-center rounded-md bg-accent font-mono font-semibold text-on-accent">F</span>
+          <span className="font-mono text-sm font-medium tracking-[0.2em]">FAIRWORTH</span>
         </Link>
         <nav aria-label="Primary" className="flex items-center gap-3 text-sm text-muted sm:gap-6">
           {NAV.map((n) => (

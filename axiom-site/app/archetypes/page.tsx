@@ -7,8 +7,8 @@ import { APP_URL, GH_URL } from '../_lib/site'
 import { SUBSECTORS, tagLabel, TAG_COUNT, TICKER_COUNT, DEFAULT_G, G_MIN, G_MAX } from '../_lib/subsectors'
 
 export const metadata: Metadata = {
-  title: 'Archetypes: how Axiom sorts companies | Axiom',
-  description: `Axiom tags ${TICKER_COUNT} US tickers into ${TAG_COUNT} sub-sectors before any math runs. Each tag has its own terminal growth rate, from ${G_MIN.toFixed(1)}% to ${G_MAX.toFixed(1)}%.`,
+  title: 'Archetypes: how Fairworth sorts companies | Fairworth',
+  description: `Fairworth tags ${TICKER_COUNT} US tickers into ${TAG_COUNT} sub-sectors before any math runs. Each tag has its own terminal growth rate, from ${G_MIN.toFixed(1)}% to ${G_MAX.toFixed(1)}%.`,
 }
 
 
@@ -19,7 +19,7 @@ const CALLS = [
     looks: 'a steady compounder with a fat margin and a dividend. Every screen wants to DCF it.',
     routes: 'Priced on earnings (P/E), not a DCF.',
     because:
-      'Deposits are not debt, loans are not capex, and free cash flow has no clean meaning when the balance sheet is the business. A DCF on a bank gives a confident, wrong number. Banks are priced on P/E instead, because Axiom does not store book value.',
+      'Deposits are not debt, loans are not capex, and free cash flow has no clean meaning when the balance sheet is the business. A DCF on a bank gives a confident, wrong number. Banks are priced on P/E instead, because Fairworth does not store book value.',
   },
   {
     who: 'Intel',
@@ -48,7 +48,7 @@ export default function ArchetypesPage() {
           <p className="eyebrow mb-5"><span aria-hidden className="eyebrow-rule" />Archetypes</p>
           <h1 className="max-w-3xl text-[2.4rem] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-6xl">Different businesses get different math.</h1>
           <p className="mt-6 max-w-prose text-lg leading-relaxed text-muted">
-            Before Axiom discounts a single cash flow, it decides what kind of company it is looking at. A bank gets price-to-earnings. A REIT gets price-to-FFO.
+            Before Fairworth discounts a single cash flow, it decides what kind of company it is looking at. A bank gets price-to-earnings. A REIT gets price-to-FFO.
             Utilities get a dividend model. The sorting is the part most tools skip, and the part where one wrong call changes the answer most.
           </p>
           <dl className="mt-10 grid max-w-2xl grid-cols-3 divide-x divide-line border border-line bg-surface">

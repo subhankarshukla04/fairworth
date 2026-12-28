@@ -1,1 +1,1 @@
-"""AXIOM Export Module — PDF pitchbooks and Excel DCF models."""
+"""Fairworth Export Module — PDF pitchbooks and Excel DCF models."""

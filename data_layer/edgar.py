@@ -2,7 +2,7 @@
 SEC EDGAR XBRL client.
 Fetches company financials, Form 4 insider trades, 13F holdings.
 All free, no API key required.
-Required header: User-Agent: AXIOM-Platform your@email.com
+Required header: User-Agent: Fairworth-Platform your@email.com
 """
 
 import json
@@ -17,7 +17,7 @@ logger = logging.getLogger(__name__)
 
 EDGAR_BASE = 'https://data.sec.gov'
 EDGAR_SEARCH = 'https://efts.sec.gov/LATEST/search-index'
-USER_AGENT = 'AXIOM-Platform axiom@example.com'
+USER_AGENT = 'Fairworth-Platform axiom@example.com'
 
 # XBRL concept mappings — companies use different tags
 REVENUE_CONCEPTS = [

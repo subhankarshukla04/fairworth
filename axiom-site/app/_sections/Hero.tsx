@@ -22,7 +22,7 @@ export function Hero() {
             Value any US stock. <span className="text-accent">See every assumption.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Axiom estimates what a US stock is worth from its future cash flows (a DCF), and shows every input. The DCF is built from company filings, not analyst targets. Price multiples (EV/EBITDA and P/E) sit beside it for context.
+            Fairworth estimates what a US stock is worth from its future cash flows (a DCF), and shows every input. The DCF is built from company filings, not analyst targets. Price multiples (EV/EBITDA and P/E) sit beside it for context.
           </p>
           <p className="mt-3 max-w-xl leading-relaxed text-muted">Pick one of 12 sample companies, or type any ticker. Free, read-only, no sign-up.</p>
           <div className="mt-8 flex flex-wrap gap-3">

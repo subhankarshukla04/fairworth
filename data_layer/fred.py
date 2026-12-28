@@ -58,7 +58,7 @@ class FredClient:
                 f'{FRED_BASE}?series_id={series_id}'
                 f'&api_key={self.api_key}&sort_order=desc&limit=5&file_type=json'
             )
-            req = urllib.request.Request(url, headers={'User-Agent': 'AXIOM-Platform/1.0'})
+            req = urllib.request.Request(url, headers={'User-Agent': 'Fairworth-Platform/1.0'})
             with urllib.request.urlopen(req, timeout=8) as resp:
                 payload = json.loads(resp.read().decode())
 
@@ -109,7 +109,7 @@ class FredClient:
                 f'{FRED_BASE}?series_id=A191RL1Q225SBEA'
                 f'&api_key={self.api_key}&sort_order=desc&limit=40&file_type=json'
             )
-            req = urllib.request.Request(url, headers={'User-Agent': 'AXIOM-Platform/1.0'})
+            req = urllib.request.Request(url, headers={'User-Agent': 'Fairworth-Platform/1.0'})
             with urllib.request.urlopen(req, timeout=8) as resp:
                 payload = json.loads(resp.read().decode())
 

@@ -3,10 +3,10 @@ import { SectionHead } from '../_components/SectionHead'
 import { FootballField } from '../_components/FootballField'
 
 const STEPS = [
-  { n: '01', t: 'Pick a company.', b: 'Open one of the 12 samples, or type a US ticker. Axiom pulls financials from Yahoo Finance.' },
+  { n: '01', t: 'Pick a company.', b: 'Open one of the 12 samples, or type a US ticker. Fairworth pulls financials from Yahoo Finance.' },
   {
     n: '02',
-    t: 'Axiom runs the model.',
+    t: 'Fairworth runs the model.',
     b: 'It projects 10 years of free cash flow from consensus growth, discounts them at a WACC built from Damodaran industry betas and his monthly implied equity risk premium, adds a terminal value that charges reinvestment for growth, then adds cash, subtracts debt and divides by shares. EV/EBITDA and P/E are computed too, and shown next to the DCF. The final price is 100% DCF; multiples are shown beside it, not blended in.',
   },
   {

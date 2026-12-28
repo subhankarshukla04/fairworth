@@ -102,7 +102,7 @@ def _build_dcf_sheet(ws, company: dict, valuation: dict):
         ws.column_dimensions[col].width = 12
 
     # ── Title ─────────────────────────────────────────────────────────────────
-    ws['A1'] = f"AXIOM — DCF Model: {company.get('name', 'Unknown')} ({company.get('ticker', '')})"
+    ws['A1'] = f"Fairworth — DCF Model: {company.get('name', 'Unknown')} ({company.get('ticker', '')})"
     ws['A1'].font = Font(name=BODY_FONT, bold=True, size=14)
     ws['A2'] = f"Valuation Date: {datetime.utcnow().strftime('%Y-%m-%d')}  |  For Internal Use Only"
     ws['A2'].font = Font(name=BODY_FONT, italic=True, size=10, color='666666')

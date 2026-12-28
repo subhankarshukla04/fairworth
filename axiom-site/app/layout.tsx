@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
-  openGraph: { title: OG_TITLE, description: OG_DESCRIPTION, type: 'website', siteName: 'Axiom' },
+  openGraph: { title: OG_TITLE, description: OG_DESCRIPTION, type: 'website', siteName: 'Fairworth' },
   twitter: { card: 'summary_large_image', title: OG_TITLE, description: OG_DESCRIPTION },
 }
 
